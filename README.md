@@ -17,6 +17,7 @@ I use both Windows and Linux, usually EndeavourOS/Arch, depending on the project
 | Repo | What it is |
 |------|------------|
 | [pocketpanel](https://github.com/dromerCode/pocketpanel) | Phone app (PWA) to run a home server: status, containers, terminal, push alerts and Claude Code chat. FastAPI + vanilla JS, modular, installs on any Ubuntu + Docker + Tailscale box |
+| [mangado](https://github.com/dromerCode/mangado) | Which manga I own and which I want: barcode scanner, 3D bookshelf in plain CSS and offline PWA. FastAPI + SQLite + vanilla JS, self-hosted with Docker (UI in Spanish) |
 | [portfolio](https://github.com/dromerCode/portfolio) | My bilingual portfolio, self-hosted on my homelab: [portfolio.pichahouse.es](https://portfolio.pichahouse.es) |
 | [tabmon](https://github.com/dromerCode/tabmon) | Use an Android tablet as an extended monitor on niri over USB (Rust) |
 | [subtrack](https://github.com/dromerCode/subtrack) | Self-hosted subscription tracker: Spring Boot + React/TypeScript + PostgreSQL, one Docker image, English/Spanish UI |
